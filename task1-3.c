@@ -10,7 +10,7 @@ double* calc_elements(double *ptr_array, int n);
 void task2();
 double sum_elements(double *ptr_array, int begin, int end);
 int find_element(double *ptr_array, int n, double element); 
-double task3();
+double task3(double *ptr_array, int n,int k);
 
 int main(){
     setlocale(LC_ALL,"ru_RU.UTF-8");
